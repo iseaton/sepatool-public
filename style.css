@@ -1,0 +1,225 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 10px 40px;
+}
+
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    border-radius: 0;
+    padding: 0 25px 0 5px;
+    background-image: url('icons/chevron.png');
+    background-position: calc(100% - 5px);
+    background-size: 8px 8px, 8px 8px, 2.0em 2.5em;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+*:focus {
+    outline: none;
+}
+
+#navbar ul {
+    border-radius: 5px 5px 0 0;
+}
+
+#navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+#navbar li {
+  float: left;
+}
+
+#navbar li a {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+#navbar li a:hover:not(.active), #navbar .dropdown:hover > a {
+  background-color: purple;
+}
+
+#navbar li.dropdown {
+  display: inline-block;
+}
+
+#navbar .dropdown div {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+#navbar .dropdown div a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+#navbar .dropdown div a:hover {
+    background-color: #f1f1f1;
+}
+
+#navbar .dropdown:hover div {
+  display: block;
+}
+
+#navbar .active {
+  background-color: #222;
+}
+
+.valid {
+    color: green;
+}
+
+.invalid {
+    color: red;
+}
+
+.datatable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    margin: 10px 0;
+    line-height: 22px;
+}
+
+.datatable tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.datatable tr:first-child {
+    background-color: #ddd;
+    font-weight: 700;
+    line-height: 24px;
+}
+
+.datatable tr:first-child td {
+
+    /*line-height: 24px;*/
+    padding: 4px 8px;
+    cursor: default;
+    font-size: 12px;
+    vertical-align: middle;
+    font-family: Arial, sans-serif;
+}
+
+
+.datatable tr:not(:first-child):hover {
+    background-color: #e6d6ff;
+}
+
+.datatable td {
+    padding: 2px 8px;
+    font-family: verdana, sans-serif;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.datatable.indexed td:first-child {
+    text-align: center;
+}
+
+.datatable.multi-select td:nth-child(2) {
+    line-height: 0;
+}
+
+.datatable.indexed tr:not(:first-child) td:first-child {
+    color: #aaa;
+}
+
+.datatable tr.archived {
+    background-color: #fcc;
+    color: #aaa;
+}
+
+div::after {
+    content: "";
+    clear: both;
+    display: block;
+}
+
+.form-filter > * {
+    margin-top: 10px;
+}
+
+.form-filter :not(i){
+    float: left;
+    height: 30px;
+}
+
+.form-filter :not(select){
+    line-height: 30px;
+}
+
+.form-group > * {
+    border: 1px solid #ccc;
+}
+
+.form-filter input[type="search"] {
+    width: 200px;
+    padding-left: 6px;
+}
+
+.form-filter input[type="submit"] {
+    width: 30px;
+    background-color: #eee;
+    background-image: url('icons/magnifier.png');
+    background-size: 13px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.form-filter input[type="submit"]:hover {
+    background-color: #ddd;
+}
+
+.form-filter input[type="submit"]:focus {
+    background-color: #f4f4f4;
+}
+
+.form-filter input, select {
+    font-size: 12px;
+}
+
+.form-filter .form-group {
+    margin-right: 12px;
+}
+
+.form-filter .form-group > label {
+    height: 28px;
+    line-height: 28px;
+    padding: 0 6px;
+    background-color: #eee;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-filter .form-group > :nth-child(n+2) {
+    border-left: none;
+}
+
+.form-filter .form-group > :first-child {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.form-filter .form-group > :last-child {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
